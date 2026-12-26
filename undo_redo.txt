@@ -1,0 +1,26 @@
+GED
+
+	Undo Commands
+	     1.	Properties
+	     2.	Insert Node
+	     3.	Move
+	     4.	Properties
+	     5.	Paste
+	     6.	Properties
+
+
+RPW
+
+	Undo Commands
+	     1.	||Compilation Report||Flow Summary
+
+
+WED
+
+	Undo Commands
+	     1.	Move Waveform Interval(s)
+			 ***  ***  *** 
+	     2.	Clock
+	     3.	Insert Node or Bus
+
+
